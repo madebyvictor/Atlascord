@@ -8,9 +8,12 @@ module.exports = {
     const configManager = new ConfigManager();
     configManager.load(context);
 
-    const controller = new DiscordController(configManager);
+    const controller = new DiscordController(configManager, (status) => {
+      if (context.emitEvent) {
+        context.emitEvent("AtlascordStatus", { status });
+      }
+    });
 
-    // Context / extension API settings support
     if (context.registerSettings) {
       context.registerSettings({
         id: "atlascord",
@@ -41,11 +44,14 @@ module.exports = {
       }
     });
 
-    // Custom configuration change event from IDE UI
     context.onEvent("AtlascordConfigChanged", (payload) => {
       if (payload && typeof payload === "object") {
         configManager.updateAll(payload, context);
       }
+    });
+
+    context.onEvent("AtlascordToggleConnect", () => {
+      controller.toggleConnection();
     });
 
     // Connect to Discord
