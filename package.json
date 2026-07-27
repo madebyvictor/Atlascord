@@ -1,0 +1,22 @@
+{
+  "name": "atlascord",
+  "version": "1.0.0",
+  "description": "Customizable Discord Rich Presence extension for Atlas Studio",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eren-Jaeger-DEV/Atlascord.git"
+  },
+  "keywords": [
+    "atlas",
+    "discord",
+    "rich-presence",
+    "atlascord",
+    "vscord"
+  ],
+  "author": "Eren-Jaeger-DEV",
+  "license": "MIT",
+  "dependencies": {
+    "discord-rpc": "^4.0.1"
+  }
+}
