@@ -5,7 +5,7 @@
   "main": "main.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Eren-Jaeger-DEV/Atlascord.git"
+    "url": "https://github.com/madebyvictor/Atlascord.git"
   },
   "keywords": [
     "atlas",
@@ -14,7 +14,7 @@
     "atlascord",
     "vscord"
   ],
-  "author": "Eren-Jaeger-DEV",
+  "author": "madebyvictor",
   "license": "MIT",
   "dependencies": {
     "discord-rpc": "^4.0.1"

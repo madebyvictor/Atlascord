@@ -2,7 +2,7 @@
   "id": "atlascord",
   "name": "Atlascord (Discord Rich Presence)",
   "version": "1.0.0",
-  "publisher": "Eren-Jaeger-DEV",
+  "publisher": "madebyvictor",
   "description": "Customizable Discord Rich Presence plugin for Atlas Studio — displays real-time active editor, line numbers, workspace details, and diagnostics status on Discord.",
   "main": "main.js",
   "activationEvents": [

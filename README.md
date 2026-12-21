@@ -1,6 +1,6 @@
 # Atlascord 🚀
 
-**Atlascord** is the official, fully-customizable **Discord Rich Presence** extension for [Atlas Studio IDE](https://github.com/Eren-Jaeger-DEV/Atlas). It displays your active editing file, workspace name, current line/column, problems count, and custom presence buttons directly on your Discord profile!
+**Atlascord** is the official, fully-customizable **Discord Rich Presence** extension for [Atlas Studio IDE](https://github.com/madebyvictor/Atlas). It displays your active editing file, workspace name, current line/column, problems count, and custom presence buttons directly on your Discord profile!
 
 ---
 
@@ -35,7 +35,7 @@ Atlascord supports the following configuration parameters:
 | `status.idle.timeout` | `number` | `300` | Timeout in seconds to enter idle state |
 | `status.buttons.button1.enabled` | `boolean` | `true` | Enable Button 1 |
 | `status.buttons.button1.label` | `string` | `"Atlas Studio"` | Text for Button 1 |
-| `status.buttons.button1.url` | `string` | `"https://github.com/Eren-Jaeger-DEV/Atlas"` | Link URL for Button 1 |
+| `status.buttons.button1.url` | `string` | `"https://github.com/madebyvictor/Atlas"` | Link URL for Button 1 |
 | `status.buttons.button2.enabled` | `boolean` | `false` | Enable Button 2 |
 
 ---
@@ -69,4 +69,4 @@ You can use any of the following dynamic variables in `status.details.text.*` or
 
 ## 📄 License
 
-[MIT License](LICENSE) - Eren-Jaeger-DEV
+[MIT License](LICENSE) - madebyvictor

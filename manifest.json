@@ -2,7 +2,7 @@
   "id": "atlascord",
   "name": "Atlascord",
   "version": "1.0.0",
-  "publisher": "Eren-Jaeger-DEV",
+  "publisher": "madebyvictor",
   "description": "Customizable Discord Rich Presence extension for Atlas Studio",
   "main": "main.js",
   "permissions": [
